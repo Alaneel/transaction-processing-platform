@@ -1,6 +1,6 @@
 # Reviewed local server images
 
-The demo and real-dependency tests build these small derivatives locally. PostgreSQL stays on **17.11** and Kafka stays on **4.3.1**; entrypoints, storage formats, listener configuration, and single-node demo topology are retained. These are educational fixtures, not a production deployment template.
+The demo and real-dependency tests build these small derivatives locally. PostgreSQL stays on **17.11** and Kafka stays on **4.3.2**; entrypoints, storage formats, listener configuration, and single-node demo topology are retained. These are educational fixtures, not a production deployment template.
 
 - `kafka.Dockerfile` keeps the immutable official JVM broker, updates 25 vulnerable-library jars on their existing supported branches, replaces its JRE with the same pinned Temurin 21.0.12.1+1 used by the application, and applies exact Alpine 3.24 package updates.
 - `postgres/` contains the database/helper derivative and its own provenance and license files.

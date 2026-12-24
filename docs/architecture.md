@@ -1,6 +1,6 @@
 # Architecture
 
-The platform is a modular monolith with a synchronous financial core and independently managed event workers. Java 21 and Spring Boot 4.1.1 provide HTTP transport, validation, JDBC transactions, a bounded Hikari pool and Micrometer/Actuator. PostgreSQL 17.11 stores the authoritative ledger, balances, outbox, consumer inbox, activity projection and quarantine audits. Flyway owns versioned DDL. Kafka broker/client 4.3.1 provide asynchronous transport outside the financial transaction.
+The platform is a modular monolith with a synchronous financial core and independently managed event workers. Java 21 and Spring Boot 4.1.1 provide HTTP transport, validation, JDBC transactions, a bounded Hikari pool and Micrometer/Actuator. PostgreSQL 17.11 stores the authoritative ledger, balances, outbox, consumer inbox, activity projection and quarantine audits. Flyway owns versioned DDL. Kafka broker/client 4.3.2 provide asynchronous transport outside the financial transaction.
 
 The completed Phase 1 snapshot is commit `2fd2543`, with its historical [testing](testing.md), [performance](performance.md), [query plans](query-plans.md) and ADRs 001–003 preserved. The Phase 2 event pipeline is retained at implementation commit `503ed39`. Phase 3 adds bounded asynchronous batch publication and optional sampled admission while preserving those financial and consumer boundaries. Historical measurements remain separate from the [matched Phase 3 methodology](phase3-benchmark-methodology.md).
 
