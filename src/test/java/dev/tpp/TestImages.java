@@ -28,7 +28,7 @@ final class TestImages {
   private static final class Kafka {
     private static final DockerImageName IMAGE = build("kafka", Path.of("docker"), "kafka.Dockerfile",
         List.of("alpine-packages.lock", "install-alpine-patches.sh", "kafka-libraries.lock",
-            "update-kafka-libraries.sh"), "apache/kafka");
+            "kafka-bundled-libraries.lock", "verify-kafka-bundled-libraries.sh"), "apache/kafka");
   }
 
   private static final class Postgres {

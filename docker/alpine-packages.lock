@@ -6,7 +6,7 @@ aarch64|libssl3|3.5.10-r0|https://dl-cdn.alpinelinux.org/alpine/v3.24/main/aarch
 aarch64|openssl|3.5.10-r0|https://dl-cdn.alpinelinux.org/alpine/v3.24/main/aarch64/openssl-3.5.10-r0.apk|dc49880d64a0871bee7ec78e316796a714d43b581e34c84d25bce06c086d1c3d
 aarch64|p11-kit|0.26.2-r0|https://dl-cdn.alpinelinux.org/alpine/v3.24/main/aarch64/p11-kit-0.26.2-r0.apk|0ad7cbbc011491b604b4d8fb8aafb6ce2a271c19eb8b785dd51f1704c61c58a5
 aarch64|p11-kit-trust|0.26.2-r0|https://dl-cdn.alpinelinux.org/alpine/v3.24/main/aarch64/p11-kit-trust-0.26.2-r0.apk|6a39cb8ba9a68a178f404300409398b7f806bdfe3060621b5428f42abcf7173c
-aarch64|sqlite-libs|3.54.1-r0|https://dl-cdn.alpinelinux.org/alpine/v3.24/main/aarch64/sqlite-libs-3.54.1-r0.apk|eca7a0df6fcb81a895c2700bc862ee24ba96610f894eee9ba1ca2601473e07e9
+aarch64|sqlite-libs|3.54.1-r1|https://dl-cdn.alpinelinux.org/alpine/v3.24/main/aarch64/sqlite-libs-3.54.1-r1.apk|16c0b81b2fc1ef923a95cdc483d938c6a0450c650b03f8c4d8ac313f2bf348d7
 aarch64|zlib|1.4-r0|https://dl-cdn.alpinelinux.org/alpine/v3.24/main/aarch64/zlib-1.4-r0.apk|d3e30d012a3445222b0b4a28f1d4d97ce67387f8b48561921111696da174f0de
 x86_64|libcrypto3|3.5.10-r0|https://dl-cdn.alpinelinux.org/alpine/v3.24/main/x86_64/libcrypto3-3.5.10-r0.apk|4d83ddbbfb98473a7a203abcef0388a1ded210d9e08d9605cc3efb1f5904c817
 x86_64|libexpat|2.11.0-r0|https://dl-cdn.alpinelinux.org/alpine/v3.24/main/x86_64/libexpat-2.11.0-r0.apk|3779d8b0dfac33f82fd4ca0749318066e6beabe77cd788aa2d9f502e74a87b07
