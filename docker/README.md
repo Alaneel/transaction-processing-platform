@@ -1,11 +1,11 @@
 # Reviewed local server images
 
-The demo and real-dependency tests build these small derivatives locally. PostgreSQL stays on **17.11** and Kafka stays on **4.3.1**; entrypoints, storage formats, listener configuration, and single-node demo topology are retained. These are educational fixtures, not a production deployment template.
+The demo and real-dependency tests build these small derivatives locally. PostgreSQL stays on **17.11** and Kafka stays on **4.3.2**; entrypoints, storage formats, listener configuration, and single-node demo topology are retained. These are educational fixtures, not a production deployment template.
 
 - `kafka.Dockerfile` keeps the immutable official JVM broker, updates 25 vulnerable-library jars on their existing supported branches, replaces its JRE with the same pinned Temurin 21.0.12.1+1 used by the application, and applies exact Alpine 3.24 package updates.
 - `postgres/` contains the database/helper derivative and its own provenance and license files.
 - `alpine-packages.lock` pins both reviewed Linux architectures' APK bytes. Installation verifies SHA-256 and retains Alpine's package-signature verification; no unsigned-package option is used.
-- `kafka-libraries.lock` pins each replacement jar's SHA-512. `kafka-libraries.json` distinguishes publisher SHA-512 from SHA-512 calculated from a fetched HTTPS artifact that also matches the publisher's SHA-1. No cryptographic signature verification is claimed for those jars.
+- `kafka-bundled-libraries.lock` records the SHA-512 of security-relevant jars bundled in the digest-pinned Kafka 4.3.2 image. The image build verifies these jars and checks that the superseded 4.3.1 filenames in `kafka-libraries.lock` are absent. The older lock and `kafka-libraries.json` retain the 4.3.1 replacement provenance. No cryptographic signature verification is claimed for those jars.
 
 Original Kafka LICENSE/NOTICE files remain intact, replacement jars retain their embedded notices, and the copied Temurin JRE retains its `legal/` directory. No third-party jar or APK is checked into the repository. Upstream updates disappearing from public mirrors cause a build failure rather than a silent version substitution.
 

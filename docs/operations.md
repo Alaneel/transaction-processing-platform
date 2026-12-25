@@ -41,7 +41,7 @@ flowchart LR
     Reconcile --> PG
 ```
 
-The SQL transaction includes request reservation, optional admission, both account/balance locks, paired postings, balance changes, terminal state and the outbox event. The HTTP result follows database commit. Spring Boot 4.1.1 and Java 21 use explicit JDBC SQL and Flyway against PostgreSQL 17.11. Kafka broker/client 4.3.1 provide asynchronous transport. See [architecture](architecture.md), [event contract](event-contract.md), [outbox](outbox.md), [consumer reliability](consumer-reliability.md), [failure matrix](failure-matrix.md), [ledger invariants](ledger-and-invariants.md), [concurrency](concurrency.md), and [ADRs](adr/).
+The SQL transaction includes request reservation, optional admission, both account/balance locks, paired postings, balance changes, terminal state and the outbox event. The HTTP result follows database commit. Spring Boot 4.1.1 and Java 21 use explicit JDBC SQL and Flyway against PostgreSQL 17.11. Kafka broker/client 4.3.2 provide asynchronous transport. See [architecture](architecture.md), [event contract](event-contract.md), [outbox](outbox.md), [consumer reliability](consumer-reliability.md), [failure matrix](failure-matrix.md), [ledger invariants](ledger-and-invariants.md), [concurrency](concurrency.md), and [ADRs](adr/).
 
 ## Quick start
 

@@ -61,7 +61,7 @@ The Spring Boot executable archive preserves original dependency jars and their 
 | `tools.jackson.core:jackson-core` | 3.1.7 | [The Apache Software License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0.txt) |
 | `org.postgresql:postgresql` | 42.7.13 | [BSD-2-Clause](https://jdbc.postgresql.org/about/license.html) |
 | `org.checkerframework:checker-qual` | 3.55.1 | [The MIT License](https://opensource.org/licenses/MIT) |
-| `org.apache.kafka:kafka-clients` | 4.3.1 | [The Apache License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) |
+| `org.apache.kafka:kafka-clients` | 4.3.2 | [The Apache License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) |
 | `com.github.luben:zstd-jni` | 1.5.6-10 | [BSD 2-Clause License](https://opensource.org/licenses/BSD-2-Clause) |
 | `at.yawk.lz4:lz4-java` | 1.11.4 | [Apache License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0) |
 | `org.xerial.snappy:snappy-java` | 1.1.10.7 | [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0.html) |

@@ -4,3 +4,5 @@
 !install-alpine-patches.sh
 !kafka-libraries.lock
 !update-kafka-libraries.sh
+!kafka-bundled-libraries.lock
+!verify-kafka-bundled-libraries.sh
